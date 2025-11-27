@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" th:href="@{/estilos.css}">
+    <title>Gestión de Nóminas</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        ul { list-style: none; }
+        li { margin: 10px 0; }
+        a { text-decoration: none; color: blue; }
+    </style>
+</head>
+<body>
+<h1>Menú Principal</h1>
+<nav>
+    <ul>
+        <li><a th:href="@{/empresa/listar}">Mostrar Información de Empleados</a></li>
+        <li><a th:href="@{/empresa/buscarSalario}">Mostrar salario de un empleado</a></li>
+        <li><a th:href="@{/empresa/buscarEmpleado}">Modificar datos de un empleado</a></li>
+    </ul>
+</nav>
+</body>
+</html>

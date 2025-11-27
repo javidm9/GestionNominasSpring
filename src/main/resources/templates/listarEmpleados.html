@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" th:href="@{/estilos.css}">
+    <title>Lista de Empleados</title>
+    <style>
+        table { border-collapse: collapse; width: 80%; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+<h2>Información de los Empleados</h2>
+<table>
+    <thead>
+    <tr>
+        <th>Nombre</th>
+        <th>DNI</th>
+        <th>Sexo</th>
+        <th>Categoría</th>
+        <th>Años</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="empleado : ${listaDeEmpleados}">
+        <td th:text="${empleado.nombre}">Nombre</td>
+        <td th:text="${empleado.dni}">DNI</td>
+        <td th:text="${empleado.sexo}">S</td>
+        <td th:text="${empleado.categoria}">0</td>
+        <td th:text="${empleado.anyos}">0</td>
+    </tr>
+    </tbody>
+</table>
+<br>
+<a th:href="@{/empresa/}">Volver al Menú</a>
+</body>
+</html>
